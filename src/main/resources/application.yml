@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: firm-registration-service
+  datasource:
+    url: jdbc:postgresql://localhost:5432/insurance_firm_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+server:
+  port: 8081
